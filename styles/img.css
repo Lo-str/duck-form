@@ -1,0 +1,21 @@
+/* Wrap */
+.duck {
+    max-width: 1050px;
+    width: 100%;
+    min-height: 690px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    position: absolute;
+    top: -5px;
+    right: -25px;
+    z-index: 2;
+    pointer-events: none;
+}
+
+/* Image */
+.duck__img {
+    max-width: 663px;
+    width: 100%;
+    height: auto;   
+}

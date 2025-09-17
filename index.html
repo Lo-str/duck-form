@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quack?</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <!-- Normalize and stylesheet links -->
+    <link rel="stylesheet" href="styles/normalize-code.css">
+    <link rel="stylesheet" href="styles/index.css">
+    <link rel="stylesheet" href="styles/form.css">
+    <link rel="stylesheet" href="styles/img.css">
+</head>
+<body>
+    <!-- Main -->
+    <main class="main">
+        <!-- Image -->
+        <div class="duck">
+            <img class="duck__img" src="images/duck.png" alt="Yellow duck">
+        </div>
+        <!-- Main block -->
+        <section class="block">
+            <div class="block__left">
+                <!-- Form container -->
+                <form class="form">
+                    
+                    <!-- Main form block -->
+                    <label class="form__field">
+                        <span class="form__label">Quack's name</span>
+                        <span class="form__line form__line--long">
+                            <input type="text" name="name" class="form__input">
+                        </span>
+                    </label>
+
+                    <label class="form__field">
+                        <span class="form__label">email</span>
+                        <span class="form__line form__line--short">
+                            <input type="text" name="email" class="form__input" placeholder="Your Email">
+                        </span>
+                    </label>
+
+                    <label class="form__field">
+                        <span class="form__label">duck type</span>
+                        <span class="form__line form__line--short">
+                            <select id="select" class="form__select" required>
+                                <option value="" disabled selected hidden>Choose a duck</option>
+                                <option value="og">OG</option>
+                                <option value="blue">Blue</option>
+                                <option value="red">Red</option>
+                                <option value="green">Green</option>
+                            </select>
+                        </span>
+                    </label>
+
+                    <label class="form__field">
+                        <span class="form__label">message</span>
+                        <span class="form__line form__line--long">
+                            <textarea class="form__textarea" cols="30" rows="1" placeholder="Your Message"></textarea>
+                        </span>
+                    </label>
+
+                    <!-- Button -->
+                    <div class="form__action">
+                        <button type="submit" class="form__btn">send message</button>
+                    </div>
+                </form>
+            </div>
+            
+            <!-- Yellow block -->
+            <div class="block__right"></div>
+            
+        </section>
+    </main>
+</body>
+</html>

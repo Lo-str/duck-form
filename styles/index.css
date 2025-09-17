@@ -1,0 +1,61 @@
+/* Body */
+body {
+    background-color: #9DBEBB;
+    min-height: 100vh;
+    font-family: "Roboto", sans-serif;
+    font-weight: light;
+    color:#FEFFFF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main section */
+
+.main {
+    max-width: 1005px;
+    width: 100%;
+    min-height: 655px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Blocks */
+.block {
+    max-width: 954px;
+    width: 100%;
+    min-height: 594px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.block__left {
+    max-width: 600px;
+    width: 100%;
+    min-height: 594px;
+    background-color: #BE0909;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.block__right {
+    max-width: 345px;
+    width: 100%;
+    min-height: 594px;
+    background-color: #FFB039;
+}
+
+/* Form container */
+.form {
+    max-width: 500px;
+    width: 100%;
+    min-height: 500px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
